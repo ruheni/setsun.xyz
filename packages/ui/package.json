@@ -62,7 +62,7 @@
     "prop-types": "^15.8.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "storybook": "^7.5.3",
+    "storybook": "^7.6.21",
     "tailwind-config": "workspace:*",
     "tsconfig": "workspace:*",
     "typescript": "^5.3.2",
